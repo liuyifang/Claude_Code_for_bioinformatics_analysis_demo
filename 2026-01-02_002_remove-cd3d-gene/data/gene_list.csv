@@ -1,0 +1,24 @@
+gene,category,description
+CD3E,T cell,T cell receptor complex
+CD4,T cell,CD4+ T cell marker
+CD8A,T cell,CD8+ T cell marker
+IL7R,T cell,Naive T cell marker
+CCR7,T cell,Central memory T cell marker
+MS4A1,B cell,B cell marker (CD20)
+CD79A,B cell,B cell receptor component
+CD79B,B cell,B cell receptor component
+CD19,B cell,B cell surface marker
+CD14,Monocyte,Classical monocyte marker
+LYZ,Monocyte,Lysozyme - monocyte/macrophage
+FCGR3A,Monocyte,Non-classical monocyte marker (CD16)
+MS4A7,Monocyte,Non-classical monocyte marker
+S100A8,Monocyte,Monocyte inflammation marker
+S100A9,Monocyte,Monocyte inflammation marker
+GNLY,NK cell,Granulysin - NK cell cytotoxic
+NKG7,NK cell,NK cell granule protein
+KLRD1,NK cell,NK cell receptor (CD94)
+NCAM1,NK cell,Neural cell adhesion molecule (CD56)
+FCER1A,Dendritic cell,Fc receptor - dendritic cells
+CST3,Dendritic cell,Cystatin C - dendritic cells
+PPBP,Platelet,Pro-platelet basic protein
+PF4,Platelet,Platelet factor 4
