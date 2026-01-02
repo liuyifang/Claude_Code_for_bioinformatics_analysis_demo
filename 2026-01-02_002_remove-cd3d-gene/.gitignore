@@ -1,0 +1,23 @@
+# Large data files
+*.rds
+*.h5ad
+*.h5
+*.loom
+
+# Output files
+output/*
+!output/.gitkeep
+
+# Plots (keep PDFs for version control)
+plots/*.png
+plots/*.tiff
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
