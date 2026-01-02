@@ -1,0 +1,23 @@
+# Large data files
+*.rds
+*.h5ad
+*.h5
+*.loom
+
+# Raw data
+rawData/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

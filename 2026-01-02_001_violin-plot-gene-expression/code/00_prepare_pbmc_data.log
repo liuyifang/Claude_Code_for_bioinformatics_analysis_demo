@@ -1,0 +1,192 @@
+Loading libraries...
+Loading PBMC3k dataset from SeuratData...
+Updating Seurat object...
+Validating object structure
+Updating object slots
+Ensuring keys are in the proper structure
+Warning: Assay RNA changing from Assay to Assay
+Ensuring keys are in the proper structure
+Ensuring feature names don't have underscores or pipes
+Updating slots in RNA
+Validating object structure for Assay ‘RNA’
+Object representation is consistent with the most current Seurat version
+Initial dimensions: 13714 genes x 2700 cells
+Calculating QC metrics...
+Applying QC filters (200-2500 genes, <5% MT)...
+After QC: 13714 genes x 2638 cells
+Normalizing data...
+Performing log-normalization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Warning messages:
+1: The `slot` argument of `SetAssayData()` is deprecated as of SeuratObject 5.0.0.
+ℹ Please use the `layer` argument instead.
+ℹ The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+2: The `slot` argument of `GetAssayData()` is deprecated as of SeuratObject 5.0.0.
+ℹ Please use the `layer` argument instead.
+ℹ The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+Finding variable features...
+Calculating gene variances
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Calculating feature variances of standardized and clipped values
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Scaling data...
+Centering and scaling data matrix
+  |                                                                              |                                                                      |   0%  |                                                                              |=====                                                                 |   7%  |                                                                              |==========                                                            |  14%  |                                                                              |===============                                                       |  21%  |                                                                              |====================                                                  |  29%  |                                                                              |=========================                                             |  36%  |                                                                              |==============================                                        |  43%  |                                                                              |===================================                                   |  50%  |                                                                              |========================================                              |  57%  |                                                                              |=============================================                         |  64%  |                                                                              |==================================================                    |  71%  |                                                                              |=======================================================               |  79%  |                                                                              |============================================================          |  86%  |                                                                              |=================================================================     |  93%  |                                                                              |======================================================================| 100%
+Running PCA...
+PC_ 1 
+Positive:  CST3, TYROBP, LST1, AIF1, FTL, FTH1, LYZ, FCN1, S100A9, TYMP 
+	   FCER1G, CFD, LGALS1, S100A8, CTSS, LGALS2, SERPINA1, IFITM3, SPI1, CFP 
+	   PSAP, IFI30, SAT1, COTL1, S100A11, NPC2, GRN, LGALS3, GSTP1, PYCARD 
+Negative:  MALAT1, LTB, IL32, IL7R, CD2, B2M, ACAP1, CD27, STK17A, CTSW 
+	   CD247, GIMAP5, AQP3, CCL5, SELL, TRAF3IP3, GZMA, MAL, CST7, ITM2A 
+	   MYC, GIMAP7, HOPX, BEX2, LDLRAP1, GZMK, ETS1, ZAP70, TNFAIP8, RIC3 
+PC_ 2 
+Positive:  CD79A, MS4A1, TCL1A, HLA-DQA1, HLA-DQB1, HLA-DRA, LINC00926, CD79B, HLA-DRB1, CD74 
+	   HLA-DMA, HLA-DPB1, HLA-DQA2, CD37, HLA-DRB5, HLA-DMB, HLA-DPA1, FCRLA, HVCN1, LTB 
+	   BLNK, P2RX5, IGLL5, IRF8, SWAP70, ARHGAP24, FCGR2B, SMIM14, PPP1R14A, C16orf74 
+Negative:  NKG7, PRF1, CST7, GZMB, GZMA, FGFBP2, CTSW, GNLY, B2M, SPON2 
+	   CCL4, GZMH, FCGR3A, CCL5, CD247, XCL2, CLIC3, AKR1C3, SRGN, HOPX 
+	   TTC38, APMAP, CTSC, S100A4, IGFBP7, ANXA1, ID2, IL32, XCL1, RHOC 
+PC_ 3 
+Positive:  HLA-DQA1, CD79A, CD79B, HLA-DQB1, HLA-DPB1, HLA-DPA1, CD74, MS4A1, HLA-DRB1, HLA-DRA 
+	   HLA-DRB5, HLA-DQA2, TCL1A, LINC00926, HLA-DMB, HLA-DMA, CD37, HVCN1, FCRLA, IRF8 
+	   PLAC8, BLNK, MALAT1, SMIM14, PLD4, P2RX5, IGLL5, LAT2, SWAP70, FCGR2B 
+Negative:  PPBP, PF4, SDPR, SPARC, GNG11, NRGN, GP9, RGS18, TUBB1, CLU 
+	   HIST1H2AC, AP001189.4, ITGA2B, CD9, TMEM40, PTCRA, CA2, ACRBP, MMD, TREML1 
+	   NGFRAP1, F13A1, SEPT5, RUFY1, TSC22D1, MPP1, CMTM5, RP11-367G6.3, MYL9, GP1BA 
+PC_ 4 
+Positive:  VIM, IL7R, S100A6, IL32, S100A8, S100A4, GIMAP7, S100A10, S100A9, MAL 
+	   AQP3, CD2, CD14, FYB, LGALS2, GIMAP4, ANXA1, CD27, FCN1, RBP7 
+	   LYZ, S100A11, GIMAP5, MS4A6A, S100A12, FOLR3, TRABD2A, AIF1, IL8, IFI6 
+Negative:  HLA-DQA1, CD79B, CD79A, MS4A1, HLA-DQB1, CD74, HIST1H2AC, HLA-DPB1, PF4, SDPR 
+	   TCL1A, HLA-DRB1, HLA-DPA1, HLA-DQA2, PPBP, HLA-DRA, LINC00926, GNG11, SPARC, HLA-DRB5 
+	   GP9, AP001189.4, CA2, PTCRA, CD9, NRGN, RGS18, CLU, TUBB1, GZMB 
+PC_ 5 
+Positive:  LTB, IL7R, CKB, VIM, MS4A7, AQP3, CYTIP, RP11-290F20.3, SIGLEC10, HMOX1 
+	   LILRB2, PTGES3, MAL, CD27, HN1, CD2, GDI2, CORO1B, ANXA5, TUBA1B 
+	   FAM110A, ATP1A1, TRADD, PPA1, CCDC109B, ABRACL, CTD-2006K23.1, WARS, VMO1, FYB 
+Negative:  GZMB, NKG7, S100A8, FGFBP2, GNLY, CCL4, CST7, PRF1, GZMA, SPON2 
+	   GZMH, S100A9, LGALS2, CCL3, CTSW, XCL2, CD14, CLIC3, S100A12, RBP7 
+	   CCL5, MS4A6A, GSTP1, FOLR3, IGFBP7, TYROBP, TTC38, AKR1C3, XCL1, HOPX 
+Finding neighbors and clustering...
+Computing nearest neighbor graph
+Computing SNN
+Modularity Optimizer version 1.3.0 by Ludo Waltman and Nees Jan van Eck
+
+Number of nodes: 2638
+Number of edges: 95927
+
+Running Louvain algorithm...
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+Maximum modularity in 10 random starts: 0.8728
+Number of communities: 9
+Elapsed time: 0 seconds
+Running UMAP...
+Warning: The default method for RunUMAP has changed from calling Python UMAP via reticulate to the R-native UWOT using the cosine metric
+To use Python UMAP via reticulate, set umap.method to 'umap-learn' and metric to 'correlation'
+This message will be shown once per session
+16:49:22 UMAP embedding parameters a = 0.9922 b = 1.112
+16:49:22 Read 2638 rows and found 10 numeric columns
+16:49:22 Using Annoy for neighbor search, n_neighbors = 30
+16:49:22 Building Annoy index with metric = cosine, n_trees = 50
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+16:49:23 Writing NN index file to temp file /var/folders/68/f1kctzws2cj1qjq17v6hgnfw0000gn/T//RtmpcGmsk0/file89167479f174
+16:49:23 Searching Annoy index using 1 thread, search_k = 3000
+16:49:23 Annoy recall = 100%
+16:49:23 Commencing smooth kNN distance calibration using 1 thread with target n_neighbors = 30
+16:49:23 Initializing from normalized Laplacian + noise (using RSpectra)
+16:49:23 Commencing optimization for 500 epochs, with 105140 positive edges
+16:49:23 Using rng type: pcg
+Using method 'umap'
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+16:49:25 Optimization finished
+Annotating cell types...
+
+Cell type distribution:
+
+      CD4 T cells       CD8 T cells           B cells          NK cells 
+             1160               291               344               155 
+  CD14+ Monocytes FCGR3A+ Monocytes   Dendritic cells         Platelets 
+              481               162                32                13 
+
+Saving processed Seurat object to ../output//pbmc3k_processed.rds...
+Generating UMAP plot...
+
+--- Session Info ---
+R version 4.4.2 (2024-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS 26.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] future_1.67.0           lubridate_1.9.4         forcats_1.0.0          
+ [4] stringr_1.5.1           dplyr_1.1.4             purrr_1.1.0            
+ [7] readr_2.1.5             tidyr_1.3.1             tibble_3.3.0           
+[10] tidyverse_2.0.0         ggplot2_3.5.2           pbmc3k.SeuratData_3.1.4
+[13] SeuratData_0.2.2.9001   Seurat_5.3.0            SeuratObject_5.2.0     
+[16] sp_2.2-0               
+
+loaded via a namespace (and not attached):
+  [1] deldir_2.0-4           pbapply_1.7-4          gridExtra_2.3         
+  [4] rlang_1.1.6            magrittr_2.0.3         RcppAnnoy_0.0.22      
+  [7] matrixStats_1.5.0      ggridges_0.5.7         compiler_4.4.2        
+ [10] spatstat.geom_3.5-0    systemfonts_1.2.3      png_0.1-8             
+ [13] vctrs_0.6.5            reshape2_1.4.4         crayon_1.5.3          
+ [16] pkgconfig_2.0.3        fastmap_1.2.0          labeling_0.4.3        
+ [19] promises_1.3.3         tzdb_0.5.0             ragg_1.5.0            
+ [22] jsonlite_2.0.0         goftest_1.2-3          later_1.4.4           
+ [25] spatstat.utils_3.1-5   irlba_2.3.5.1          parallel_4.4.2        
+ [28] cluster_2.1.8.1        R6_2.6.1               ica_1.0-3             
+ [31] stringi_1.8.7          RColorBrewer_1.1-3     spatstat.data_3.1-8   
+ [34] reticulate_1.43.0      parallelly_1.45.1      spatstat.univar_3.1-4 
+ [37] lmtest_0.9-40          scattermore_1.2        Rcpp_1.1.0            
+ [40] tensor_1.5.1           future.apply_1.20.0    zoo_1.8-14            
+ [43] sctransform_0.4.2      timechange_0.3.0       httpuv_1.6.16         
+ [46] Matrix_1.7-4           splines_4.4.2          igraph_2.1.4          
+ [49] tidyselect_1.2.1       abind_1.4-8            codetools_0.2-20      
+ [52] spatstat.random_3.4-1  miniUI_0.1.2           spatstat.explore_3.5-2
+ [55] listenv_0.9.1          lattice_0.22-7         plyr_1.8.9            
+ [58] withr_3.0.2            shiny_1.11.1           ROCR_1.0-11           
+ [61] Rtsne_0.17             fastDummies_1.7.5      survival_3.8-3        
+ [64] polyclip_1.10-7        fitdistrplus_1.2-4     pillar_1.11.0         
+ [67] KernSmooth_2.23-26     plotly_4.11.0          generics_0.1.4        
+ [70] RcppHNSW_0.6.0         hms_1.1.3              scales_1.4.0          
+ [73] globals_0.18.0         xtable_1.8-4           glue_1.8.0            
+ [76] lazyeval_0.2.2         tools_4.4.2            data.table_1.17.8     
+ [79] RSpectra_0.16-2        RANN_2.6.2             dotCall64_1.2         
+ [82] cowplot_1.2.0          grid_4.4.2             nlme_3.1-168          
+ [85] patchwork_1.3.2        cli_3.6.5              rappdirs_0.3.3        
+ [88] spatstat.sparse_3.1-0  textshaping_1.0.3      spam_2.11-1           
+ [91] viridisLite_0.4.2      uwot_0.2.3             gtable_0.3.6          
+ [94] digest_0.6.37          progressr_0.15.1       ggrepel_0.9.6         
+ [97] htmlwidgets_1.6.4      farver_2.1.2           htmltools_0.5.8.1     
+[100] lifecycle_1.0.4        httr_1.4.7             mime_0.13             
+[103] MASS_7.3-65           
+
+Script completed successfully.

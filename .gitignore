@@ -1,0 +1,68 @@
+# Bioinformatics project .gitignore
+# Only track code, scripts, and documentation
+
+# Ignore everything by default
+*
+
+# But track directories
+!*/
+
+# Track essential files
+!.gitignore
+!.gitkeep
+
+# Track scripts and code
+!**/*.sh
+!**/*.R
+!**/*.Rmd
+!**/*.py
+!**/*.ipynb
+!**/*.log
+
+# Track documentation
+!**/*.md
+!**/*.csv
+!**/*.txt
+!**/*.json
+
+# Track project files
+!LICENSE
+!CLAUDE.md
+!*.Rproj
+
+# Ignore R project user settings
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+
+# Ignore large data files (even if .rds, .h5ad match patterns above)
+*.rds
+*.RDS
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.mtx.gz
+
+# Ignore output directories content
+**/output/**
+!**/output/.gitkeep
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.bak
